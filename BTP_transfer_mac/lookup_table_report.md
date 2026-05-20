@@ -1,0 +1,49 @@
+## Energy-Quality Lookup Table (Sample)
+
+| Task | Model | Prompt Level | Energy (J/token) | Accuracy (%) |
+|------|-------|--------------|------------------|--------------|
+| classification | gpt35_turbo | raw | 0.00065 | 90 |
+| classification | llama3_70b | raw | 0.00250 | 92 |
+| classification | llama3_8b | raw | 0.00030 | 85 |
+| classification | llama3_8b | aggressive | 0.00018 | 83 |
+| code_generation | gpt35_turbo | raw | 0.00070 | 88 |
+| code_generation | gpt4 | raw | 0.00320 | 92 |
+| code_generation | llama3_70b | raw | 0.00095 | 91 |
+| code_generation | llama3_70b | mild | 0.00075 | 90 |
+| code_generation | llama3_70b | moderate | 0.00060 | 89 |
+| code_generation | llama3_70b | aggressive | 0.00050 | 87 |
+| code_generation | llama3_8b | raw | 0.00035 | 75 |
+| code_generation | llama3_8b | mild | 0.00028 | 77 |
+| code_generation | llama3_8b | moderate | 0.00022 | 79 |
+| code_generation | llama3_8b | aggressive | 0.00019 | 81 |
+| creative_writing | gpt4 | raw | 0.00380 | 95 |
+| creative_writing | llama3_70b | raw | 0.00300 | 91 |
+| creative_writing | llama3_8b | raw | 0.00048 | 82 |
+| extraction | gpt35_turbo | raw | 0.00068 | 88 |
+| extraction | llama3_70b | raw | 0.00260 | 90 |
+| extraction | llama3_8b | raw | 0.00032 | 80 |
+| extraction | llama3_8b | moderate | 0.00022 | 82 |
+| factual_qa | gpt35_turbo | raw | 0.00080 | 90 |
+| factual_qa | gpt35_turbo | moderate | 0.00055 | 89 |
+| factual_qa | gpt4 | raw | 0.00350 | 96 |
+| factual_qa | gpt4 | moderate | 0.00220 | 95 |
+| factual_qa | llama3_70b | raw | 0.00273 | 94 |
+| factual_qa | llama3_70b | moderate | 0.00137 | 93 |
+| factual_qa | llama3_8b | raw | 0.00045 | 82 |
+| factual_qa | llama3_8b | mild | 0.00035 | 84 |
+| factual_qa | llama3_8b | moderate | 0.00030 | 88 |
+| factual_qa | llama3_8b | aggressive | 0.00023 | 86 |
+| factual_qa | mistral_7b | raw | 0.00040 | 83 |
+| factual_qa | mistral_7b | moderate | 0.00028 | 85 |
+| reasoning | gpt4 | raw | 0.00360 | 93 |
+| reasoning | llama3_70b | raw | 0.00290 | 89 |
+| reasoning | llama3_70b | moderate | 0.00180 | 88 |
+| reasoning | llama3_8b | raw | 0.00042 | 72 |
+| reasoning | llama3_8b | aggressive | 0.00024 | 70 |
+| summarization | gpt35_turbo | raw | 0.00075 | 87 |
+| summarization | gpt4 | raw | 0.00340 | 94 |
+| summarization | llama3_70b | raw | 0.00280 | 91 |
+| summarization | llama3_70b | moderate | 0.00190 | 90 |
+| summarization | llama3_8b | raw | 0.00038 | 78 |
+| summarization | llama3_8b | moderate | 0.00025 | 80 |
+| summarization | llama3_8b | aggressive | 0.00020 | 77 |

@@ -1,0 +1,352 @@
+[
+  {
+    "task_type": "factual_qa",
+    "sample_idx": 1,
+    "raw_prompt": "What is the boiling point of water?",
+    "gold_answer": "100",
+    "prompt_level_0": "What is the boiling point of water?",
+    "prompt_level_1": "What is the boiling point of water? (Keep response concise.)",
+    "prompt_level_2": "State: the boiling point of water? (Keep response concise.) Respond with one short sentence only.",
+    "prompt_level_3": "State: the boiling point of water? Respond with one short sentence only. Max 50 words. Output only."
+  },
+  {
+    "task_type": "factual_qa",
+    "sample_idx": 2,
+    "raw_prompt": "Who wrote Romeo and Juliet?",
+    "gold_answer": "Shakespeare",
+    "prompt_level_0": "Who wrote Romeo and Juliet?",
+    "prompt_level_1": "Who wrote Romeo and Juliet? (Keep response concise.)",
+    "prompt_level_2": "Who wrote Romeo and Juliet? (Keep response concise.) Respond with one short sentence only.",
+    "prompt_level_3": "Who wrote Romeo and Juliet? Respond with one short sentence only. Max 50 words. Output only."
+  },
+  {
+    "task_type": "factual_qa",
+    "sample_idx": 3,
+    "raw_prompt": "What is the capital of France?",
+    "gold_answer": "Paris",
+    "prompt_level_0": "What is the capital of France?",
+    "prompt_level_1": "What is the capital of France? (Keep response concise.)",
+    "prompt_level_2": "State: the capital of France? (Keep response concise.) Respond with one short sentence only.",
+    "prompt_level_3": "State: the capital of France? Respond with one short sentence only. Max 50 words. Output only."
+  },
+  {
+    "task_type": "factual_qa",
+    "sample_idx": 4,
+    "raw_prompt": "What is 2+2?",
+    "gold_answer": "4",
+    "prompt_level_0": "What is 2+2?",
+    "prompt_level_1": "What is 2+2? (Keep response concise.)",
+    "prompt_level_2": "State: 2+2? (Keep response concise.) Respond with one short sentence only.",
+    "prompt_level_3": "State: 2+2? Respond with one short sentence only. Max 50 words. Output only."
+  },
+  {
+    "task_type": "factual_qa",
+    "sample_idx": 5,
+    "raw_prompt": "Who invented the telephone?",
+    "gold_answer": "Bell",
+    "prompt_level_0": "Who invented the telephone?",
+    "prompt_level_1": "Who invented the telephone? (Keep response concise.)",
+    "prompt_level_2": "Who invented the telephone? (Keep response concise.) Respond with one short sentence only.",
+    "prompt_level_3": "Who invented the telephone? Respond with one short sentence only. Max 50 words. Output only."
+  },
+  {
+    "task_type": "code_generation",
+    "sample_idx": 1,
+    "raw_prompt": "Write a Python function to sort a list.",
+    "gold_answer": "",
+    "prompt_level_0": "Write a Python function to sort a list.",
+    "prompt_level_1": "Write a Python function to sort a list. (Keep response concise.)",
+    "prompt_level_2": "Write a Python function to sort a list. (Keep response concise.) Output code only. No explanations.",
+    "prompt_level_3": "Write a Python function to sort a list. Output code only. No explanations. Max 50 words. Output only."
+  },
+  {
+    "task_type": "code_generation",
+    "sample_idx": 2,
+    "raw_prompt": "Implement a function to check if a number is prime.",
+    "gold_answer": "",
+    "prompt_level_0": "Implement a function to check if a number is prime.",
+    "prompt_level_1": "Implement a function to check if a number is prime. (Keep response concise.)",
+    "prompt_level_2": "Implement a function to check if a number is prime. (Keep response concise.) Output code only. No explanations.",
+    "prompt_level_3": "Implement a function to check if a number is prime. Output code only. No explanations. Max 50 words. Output only."
+  },
+  {
+    "task_type": "code_generation",
+    "sample_idx": 3,
+    "raw_prompt": "Write a Python function to sort a list.",
+    "gold_answer": "",
+    "prompt_level_0": "Write a Python function to sort a list.",
+    "prompt_level_1": "Write a Python function to sort a list. (Keep response concise.)",
+    "prompt_level_2": "Write a Python function to sort a list. (Keep response concise.) Output code only. No explanations.",
+    "prompt_level_3": "Write a Python function to sort a list. Output code only. No explanations. Max 50 words. Output only."
+  },
+  {
+    "task_type": "code_generation",
+    "sample_idx": 4,
+    "raw_prompt": "Implement a function to check if a number is prime.",
+    "gold_answer": "",
+    "prompt_level_0": "Implement a function to check if a number is prime.",
+    "prompt_level_1": "Implement a function to check if a number is prime. (Keep response concise.)",
+    "prompt_level_2": "Implement a function to check if a number is prime. (Keep response concise.) Output code only. No explanations.",
+    "prompt_level_3": "Implement a function to check if a number is prime. Output code only. No explanations. Max 50 words. Output only."
+  },
+  {
+    "task_type": "code_generation",
+    "sample_idx": 5,
+    "raw_prompt": "Write a Python function to sort a list.",
+    "gold_answer": "",
+    "prompt_level_0": "Write a Python function to sort a list.",
+    "prompt_level_1": "Write a Python function to sort a list. (Keep response concise.)",
+    "prompt_level_2": "Write a Python function to sort a list. (Keep response concise.) Output code only. No explanations.",
+    "prompt_level_3": "Write a Python function to sort a list. Output code only. No explanations. Max 50 words. Output only."
+  },
+  {
+    "task_type": "summarization",
+    "sample_idx": 1,
+    "raw_prompt": "Summarize the following article:\n\nThe quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. ",
+    "gold_answer": "A fox jumps.",
+    "prompt_level_0": "Summarize the following article:\n\nThe quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps.",
+    "prompt_level_1": "Summarize the following article: The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. (Keep response concise.)",
+    "prompt_level_2": "Summarize the following article: The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. (Keep response concise.) Summarize in 3 bullet points or less.",
+    "prompt_level_3": "Summarize the following article: The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. Summarize in 3 bullet points or less. Max 50 words. Output only."
+  },
+  {
+    "task_type": "summarization",
+    "sample_idx": 2,
+    "raw_prompt": "Summarize the following article:\n\nThe quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. ",
+    "gold_answer": "A fox jumps.",
+    "prompt_level_0": "Summarize the following article:\n\nThe quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps.",
+    "prompt_level_1": "Summarize the following article: The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. (Keep response concise.)",
+    "prompt_level_2": "Summarize the following article: The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. (Keep response concise.) Summarize in 3 bullet points or less.",
+    "prompt_level_3": "Summarize the following article: The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. Summarize in 3 bullet points or less. Max 50 words. Output only."
+  },
+  {
+    "task_type": "summarization",
+    "sample_idx": 3,
+    "raw_prompt": "Summarize the following article:\n\nThe quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. ",
+    "gold_answer": "A fox jumps.",
+    "prompt_level_0": "Summarize the following article:\n\nThe quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps.",
+    "prompt_level_1": "Summarize the following article: The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. (Keep response concise.)",
+    "prompt_level_2": "Summarize the following article: The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. (Keep response concise.) Summarize in 3 bullet points or less.",
+    "prompt_level_3": "Summarize the following article: The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. Summarize in 3 bullet points or less. Max 50 words. Output only."
+  },
+  {
+    "task_type": "summarization",
+    "sample_idx": 4,
+    "raw_prompt": "Summarize the following article:\n\nThe quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. ",
+    "gold_answer": "A fox jumps.",
+    "prompt_level_0": "Summarize the following article:\n\nThe quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps.",
+    "prompt_level_1": "Summarize the following article: The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. (Keep response concise.)",
+    "prompt_level_2": "Summarize the following article: The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. (Keep response concise.) Summarize in 3 bullet points or less.",
+    "prompt_level_3": "Summarize the following article: The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. Summarize in 3 bullet points or less. Max 50 words. Output only."
+  },
+  {
+    "task_type": "summarization",
+    "sample_idx": 5,
+    "raw_prompt": "Summarize the following article:\n\nThe quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. ",
+    "gold_answer": "A fox jumps.",
+    "prompt_level_0": "Summarize the following article:\n\nThe quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps.",
+    "prompt_level_1": "Summarize the following article: The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. (Keep response concise.)",
+    "prompt_level_2": "Summarize the following article: The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. (Keep response concise.) Summarize in 3 bullet points or less.",
+    "prompt_level_3": "Summarize the following article: The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. The quick brown fox jumps. Summarize in 3 bullet points or less. Max 50 words. Output only."
+  },
+  {
+    "task_type": "reasoning",
+    "sample_idx": 1,
+    "raw_prompt": "If A>B and B>C, what follows about A and C?",
+    "gold_answer": "A>C",
+    "prompt_level_0": "If A>B and B>C, what follows about A and C?",
+    "prompt_level_1": "If A>B and B>C, what follows about A and C? (Keep response concise.)",
+    "prompt_level_2": "If A>B and B>C, what follows about A and C? (Keep response concise.) Respond in 2-3 sentences.",
+    "prompt_level_3": "If A>B and B>C, what follows about A and C? Respond in 2-3 sentences. Max 50 words. Output only."
+  },
+  {
+    "task_type": "reasoning",
+    "sample_idx": 2,
+    "raw_prompt": "If A>B and B>C, what follows about A and C?",
+    "gold_answer": "A>C",
+    "prompt_level_0": "If A>B and B>C, what follows about A and C?",
+    "prompt_level_1": "If A>B and B>C, what follows about A and C? (Keep response concise.)",
+    "prompt_level_2": "If A>B and B>C, what follows about A and C? (Keep response concise.) Respond in 2-3 sentences.",
+    "prompt_level_3": "If A>B and B>C, what follows about A and C? Respond in 2-3 sentences. Max 50 words. Output only."
+  },
+  {
+    "task_type": "reasoning",
+    "sample_idx": 3,
+    "raw_prompt": "If A>B and B>C, what follows about A and C?",
+    "gold_answer": "A>C",
+    "prompt_level_0": "If A>B and B>C, what follows about A and C?",
+    "prompt_level_1": "If A>B and B>C, what follows about A and C? (Keep response concise.)",
+    "prompt_level_2": "If A>B and B>C, what follows about A and C? (Keep response concise.) Respond in 2-3 sentences.",
+    "prompt_level_3": "If A>B and B>C, what follows about A and C? Respond in 2-3 sentences. Max 50 words. Output only."
+  },
+  {
+    "task_type": "reasoning",
+    "sample_idx": 4,
+    "raw_prompt": "If A>B and B>C, what follows about A and C?",
+    "gold_answer": "A>C",
+    "prompt_level_0": "If A>B and B>C, what follows about A and C?",
+    "prompt_level_1": "If A>B and B>C, what follows about A and C? (Keep response concise.)",
+    "prompt_level_2": "If A>B and B>C, what follows about A and C? (Keep response concise.) Respond in 2-3 sentences.",
+    "prompt_level_3": "If A>B and B>C, what follows about A and C? Respond in 2-3 sentences. Max 50 words. Output only."
+  },
+  {
+    "task_type": "reasoning",
+    "sample_idx": 5,
+    "raw_prompt": "If A>B and B>C, what follows about A and C?",
+    "gold_answer": "A>C",
+    "prompt_level_0": "If A>B and B>C, what follows about A and C?",
+    "prompt_level_1": "If A>B and B>C, what follows about A and C? (Keep response concise.)",
+    "prompt_level_2": "If A>B and B>C, what follows about A and C? (Keep response concise.) Respond in 2-3 sentences.",
+    "prompt_level_3": "If A>B and B>C, what follows about A and C? Respond in 2-3 sentences. Max 50 words. Output only."
+  },
+  {
+    "task_type": "classification",
+    "sample_idx": 1,
+    "raw_prompt": "Is this review positive or negative? The product was amazing!",
+    "gold_answer": "1",
+    "prompt_level_0": "Is this review positive or negative? The product was amazing!",
+    "prompt_level_1": "Is this review positive or negative? The product was amazing!. (Keep response concise.)",
+    "prompt_level_2": "Is this review positive or negative? The product was amazing!. (Keep response concise.) Answer with one word: positive or negative.",
+    "prompt_level_3": "Is this review positive or negative? The product was amazing!. Answer with one word: positive or negative. Max 50 words. Output only."
+  },
+  {
+    "task_type": "classification",
+    "sample_idx": 2,
+    "raw_prompt": "Is this review positive or negative? Terrible experience.",
+    "gold_answer": "0",
+    "prompt_level_0": "Is this review positive or negative? Terrible experience.",
+    "prompt_level_1": "Is this review positive or negative? Terrible experience. (Keep response concise.)",
+    "prompt_level_2": "Is this review positive or negative? Terrible experience. (Keep response concise.) Answer with one word: positive or negative.",
+    "prompt_level_3": "Is this review positive or negative? Terrible experience. Answer with one word: positive or negative. Max 50 words. Output only."
+  },
+  {
+    "task_type": "classification",
+    "sample_idx": 3,
+    "raw_prompt": "Is this review positive or negative? The product was amazing!",
+    "gold_answer": "1",
+    "prompt_level_0": "Is this review positive or negative? The product was amazing!",
+    "prompt_level_1": "Is this review positive or negative? The product was amazing!. (Keep response concise.)",
+    "prompt_level_2": "Is this review positive or negative? The product was amazing!. (Keep response concise.) Answer with one word: positive or negative.",
+    "prompt_level_3": "Is this review positive or negative? The product was amazing!. Answer with one word: positive or negative. Max 50 words. Output only."
+  },
+  {
+    "task_type": "classification",
+    "sample_idx": 4,
+    "raw_prompt": "Is this review positive or negative? Terrible experience.",
+    "gold_answer": "0",
+    "prompt_level_0": "Is this review positive or negative? Terrible experience.",
+    "prompt_level_1": "Is this review positive or negative? Terrible experience. (Keep response concise.)",
+    "prompt_level_2": "Is this review positive or negative? Terrible experience. (Keep response concise.) Answer with one word: positive or negative.",
+    "prompt_level_3": "Is this review positive or negative? Terrible experience. Answer with one word: positive or negative. Max 50 words. Output only."
+  },
+  {
+    "task_type": "classification",
+    "sample_idx": 5,
+    "raw_prompt": "Is this review positive or negative? The product was amazing!",
+    "gold_answer": "1",
+    "prompt_level_0": "Is this review positive or negative? The product was amazing!",
+    "prompt_level_1": "Is this review positive or negative? The product was amazing!. (Keep response concise.)",
+    "prompt_level_2": "Is this review positive or negative? The product was amazing!. (Keep response concise.) Answer with one word: positive or negative.",
+    "prompt_level_3": "Is this review positive or negative? The product was amazing!. Answer with one word: positive or negative. Max 50 words. Output only."
+  },
+  {
+    "task_type": "extraction",
+    "sample_idx": 1,
+    "raw_prompt": "Extract all named entities from: John met Mary in Paris on Monday.",
+    "gold_answer": "",
+    "prompt_level_0": "Extract all named entities from: John met Mary in Paris on Monday.",
+    "prompt_level_1": "Extract all named entities from: John met Mary in Paris on Monday. (Keep response concise.)",
+    "prompt_level_2": "Extract all named entities from: John met Mary in Paris on Monday. (Keep response concise.) List extracted items, one per line.",
+    "prompt_level_3": "Extract all named entities from: John met Mary in Paris on Monday. List extracted items, one per line. Max 50 words. Output only."
+  },
+  {
+    "task_type": "extraction",
+    "sample_idx": 2,
+    "raw_prompt": "Extract all named entities from: John met Mary in Paris on Monday.",
+    "gold_answer": "",
+    "prompt_level_0": "Extract all named entities from: John met Mary in Paris on Monday.",
+    "prompt_level_1": "Extract all named entities from: John met Mary in Paris on Monday. (Keep response concise.)",
+    "prompt_level_2": "Extract all named entities from: John met Mary in Paris on Monday. (Keep response concise.) List extracted items, one per line.",
+    "prompt_level_3": "Extract all named entities from: John met Mary in Paris on Monday. List extracted items, one per line. Max 50 words. Output only."
+  },
+  {
+    "task_type": "extraction",
+    "sample_idx": 3,
+    "raw_prompt": "Extract all named entities from: John met Mary in Paris on Monday.",
+    "gold_answer": "",
+    "prompt_level_0": "Extract all named entities from: John met Mary in Paris on Monday.",
+    "prompt_level_1": "Extract all named entities from: John met Mary in Paris on Monday. (Keep response concise.)",
+    "prompt_level_2": "Extract all named entities from: John met Mary in Paris on Monday. (Keep response concise.) List extracted items, one per line.",
+    "prompt_level_3": "Extract all named entities from: John met Mary in Paris on Monday. List extracted items, one per line. Max 50 words. Output only."
+  },
+  {
+    "task_type": "extraction",
+    "sample_idx": 4,
+    "raw_prompt": "Extract all named entities from: John met Mary in Paris on Monday.",
+    "gold_answer": "",
+    "prompt_level_0": "Extract all named entities from: John met Mary in Paris on Monday.",
+    "prompt_level_1": "Extract all named entities from: John met Mary in Paris on Monday. (Keep response concise.)",
+    "prompt_level_2": "Extract all named entities from: John met Mary in Paris on Monday. (Keep response concise.) List extracted items, one per line.",
+    "prompt_level_3": "Extract all named entities from: John met Mary in Paris on Monday. List extracted items, one per line. Max 50 words. Output only."
+  },
+  {
+    "task_type": "extraction",
+    "sample_idx": 5,
+    "raw_prompt": "Extract all named entities from: John met Mary in Paris on Monday.",
+    "gold_answer": "",
+    "prompt_level_0": "Extract all named entities from: John met Mary in Paris on Monday.",
+    "prompt_level_1": "Extract all named entities from: John met Mary in Paris on Monday. (Keep response concise.)",
+    "prompt_level_2": "Extract all named entities from: John met Mary in Paris on Monday. (Keep response concise.) List extracted items, one per line.",
+    "prompt_level_3": "Extract all named entities from: John met Mary in Paris on Monday. List extracted items, one per line. Max 50 words. Output only."
+  },
+  {
+    "task_type": "creative_writing",
+    "sample_idx": 1,
+    "raw_prompt": "Write a haiku about programming.",
+    "gold_answer": "",
+    "prompt_level_0": "Write a haiku about programming.",
+    "prompt_level_1": "Write a haiku about programming. (Keep response concise.)",
+    "prompt_level_2": "Write a haiku about programming. (Keep response concise.) Keep response under 100 words.",
+    "prompt_level_3": "Write a haiku about programming. Keep response under 100 words. Max 50 words. Output only."
+  },
+  {
+    "task_type": "creative_writing",
+    "sample_idx": 2,
+    "raw_prompt": "Write a short poem about nature.",
+    "gold_answer": "",
+    "prompt_level_0": "Write a short poem about nature.",
+    "prompt_level_1": "Write a short poem about nature. (Keep response concise.)",
+    "prompt_level_2": "Write a short poem about nature. (Keep response concise.) Keep response under 100 words.",
+    "prompt_level_3": "Write a short poem about nature. Keep response under 100 words. Max 50 words. Output only."
+  },
+  {
+    "task_type": "creative_writing",
+    "sample_idx": 3,
+    "raw_prompt": "Describe a futuristic city in 3 sentences.",
+    "gold_answer": "",
+    "prompt_level_0": "Describe a futuristic city in 3 sentences.",
+    "prompt_level_1": "Describe a futuristic city in 3 sentences. (Keep response concise.)",
+    "prompt_level_2": "Describe a futuristic city in 3 sentences. (Keep response concise.) Keep response under 100 words.",
+    "prompt_level_3": "Describe a futuristic city in 3 sentences. Keep response under 100 words. Max 50 words. Output only."
+  },
+  {
+    "task_type": "creative_writing",
+    "sample_idx": 4,
+    "raw_prompt": "Write a haiku about programming.",
+    "gold_answer": "",
+    "prompt_level_0": "Write a haiku about programming.",
+    "prompt_level_1": "Write a haiku about programming. (Keep response concise.)",
+    "prompt_level_2": "Write a haiku about programming. (Keep response concise.) Keep response under 100 words.",
+    "prompt_level_3": "Write a haiku about programming. Keep response under 100 words. Max 50 words. Output only."
+  },
+  {
+    "task_type": "creative_writing",
+    "sample_idx": 5,
+    "raw_prompt": "Write a short poem about nature.",
+    "gold_answer": "",
+    "prompt_level_0": "Write a short poem about nature.",
+    "prompt_level_1": "Write a short poem about nature. (Keep response concise.)",
+    "prompt_level_2": "Write a short poem about nature. (Keep response concise.) Keep response under 100 words.",
+    "prompt_level_3": "Write a short poem about nature. Keep response under 100 words. Max 50 words. Output only."
+  }
+]
